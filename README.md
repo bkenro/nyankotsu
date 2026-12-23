@@ -1,3 +1,7 @@
+**Warning**
+このリポジトリは、Drupal 10 の EOL に伴いメンテナンスを終了しました。
+This repository is archived and no longer maintained due to Drupal 10 reaching EOL.
+
 # nyankotsu
 
 にゃんコツ商店街デモサイトのディストリビューションです。
